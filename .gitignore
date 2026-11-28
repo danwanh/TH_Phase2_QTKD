@@ -1,0 +1,15 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.trx
+
+## Secrets / local config — không đưa mật khẩu lên Git
+appsettings.Local.json
+*.local.json
+.env

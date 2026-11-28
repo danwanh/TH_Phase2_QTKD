@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:5223
+
+### Danh sách khách hàng
+GET {{baseUrl}}/api/customers
+Accept: application/json
+
+### Chi tiết khách hàng
+GET {{baseUrl}}/api/customers/1
+Accept: application/json
+
+### Chi tiết hợp đồng HD-2026-018 (Draft)
+GET {{baseUrl}}/api/contracts/1
+Accept: application/json
+
+### Hợp đồng không tồn tại -> 404 ProblemDetails
+GET {{baseUrl}}/api/contracts/999
+Accept: application/json
+
+### Danh sách bảng giá
+GET {{baseUrl}}/api/pricelists
+Accept: application/json
