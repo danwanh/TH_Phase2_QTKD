@@ -7,7 +7,6 @@ namespace QTKD.Api.Controllers;
 [Route("api/contracts")]
 public class ContractsController(IContractQueryService contracts) : ControllerBase
 {
-    /// <summary>Chi tiết hợp đồng, kèm khách hàng và bảng giá áp dụng.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType<ContractDetailDto>(StatusCodes.Status200OK)]
     [ProducesResponseType<ProblemDetails>(StatusCodes.Status404NotFound)]

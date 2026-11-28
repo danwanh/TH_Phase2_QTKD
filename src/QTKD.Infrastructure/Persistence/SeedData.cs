@@ -4,11 +4,6 @@ using QTKD.Domain.Enums;
 
 namespace QTKD.Infrastructure.Persistence;
 
-/// <summary>
-/// Dữ liệu mẫu tuần 05 (đưa vào migration bằng HasData):
-/// 2 Customer, 1 Contract Draft (HD-2026-018), 1 PriceList có 2 PriceItem.
-/// Dùng giá trị cố định để migration giống nhau trên mọi máy.
-/// </summary>
 internal static class SeedData
 {
     private static readonly DateTime SeedTime = new(2026, 11, 1, 0, 0, 0, DateTimeKind.Utc);

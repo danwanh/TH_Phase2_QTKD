@@ -7,12 +7,10 @@ namespace QTKD.Api.Controllers;
 [Route("api/pricelists")]
 public class PriceListsController(IPriceListQueryService priceLists) : ControllerBase
 {
-    /// <summary>Danh sách bảng giá kèm các dòng giá.</summary>
     [HttpGet]
     [ProducesResponseType<IReadOnlyList<PriceListDto>>(StatusCodes.Status200OK)]
     public async Task<IActionResult> GetAll(CancellationToken ct) => Ok(await priceLists.GetAllAsync(ct));
 
-    /// <summary>Chi tiết một bảng giá.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType<PriceListDto>(StatusCodes.Status200OK)]
     [ProducesResponseType<ProblemDetails>(StatusCodes.Status404NotFound)]

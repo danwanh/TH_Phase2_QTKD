@@ -25,5 +25,4 @@ app.MapControllers();
 
 app.Run();
 
-// Cho phép WebApplicationFactory<Program> dùng trong integration test (tuần 07).
 public partial class Program;

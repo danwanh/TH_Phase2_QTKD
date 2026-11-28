@@ -7,12 +7,10 @@ namespace QTKD.Api.Controllers;
 [Route("api/customers")]
 public class CustomersController(ICustomerQueryService customers) : ControllerBase
 {
-    /// <summary>Danh sách khách hàng.</summary>
     [HttpGet]
     [ProducesResponseType<IReadOnlyList<CustomerDto>>(StatusCodes.Status200OK)]
     public async Task<IActionResult> GetAll(CancellationToken ct) => Ok(await customers.GetAllAsync(ct));
 
-    /// <summary>Chi tiết một khách hàng.</summary>
     [HttpGet("{id:int}")]
     [ProducesResponseType<CustomerDto>(StatusCodes.Status200OK)]
     [ProducesResponseType<ProblemDetails>(StatusCodes.Status404NotFound)]

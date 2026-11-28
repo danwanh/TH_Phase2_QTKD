@@ -31,7 +31,6 @@ public class PriceItemConfiguration : IEntityTypeConfiguration<PriceItem>
         b.Property(x => x.ServiceName).HasMaxLength(200).IsRequired();
         b.Property(x => x.Unit).HasMaxLength(30).IsRequired();
         b.Property(x => x.UnitPrice).HasPrecision(18, 2);
-        // Một mã dịch vụ chỉ xuất hiện một lần trong một bảng giá.
         b.HasIndex(x => new { x.PriceListId, x.ServiceCode }).IsUnique();
     }
 }
